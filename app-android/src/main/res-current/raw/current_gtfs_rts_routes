@@ -1,0 +1,72 @@
+1,'1','Bonne Source - St-Jean St-Pierre - Ctr Commercial Coupe','9CC42C',49,3
+2,'2','Bonne Source - Ctr Commercial Coupe','004F9E',50,3
+3,'3','Sainte-Louise - Réveillon','E5007B',51,3
+4,'4','Montesquieu - Crabit','F8AA04',52,3
+10,'10','Narbonne - Coursan - Salles-D''Aude - Fleury Aude - St-Pierre-La-Mer','E62834',1567,3
+11,'11','Narbonne - Armissan - Vinassan','F8AA04',1568,3
+12,'12','Narbonne - Gruissan','7ECEF3',1569,3
+13,'13','Narbonne - Prat-De-Cest - Sigean / Leucate','007738',1570,3
+14,'14','Narbonne - Bages - Peyriac-De-Mer - Portel-Des-Corbières - Sigean - Port-La Nouvelle','651F82',1571,3
+15,'15','Narbonne - Montredon-Des-Corbières','A25100',1572,3
+16,'16','Narbonne - Moussan - St-Marcel-Sur-Aude - Marcorignan','9CC42C',1573,3
+17,'17','Narbonne - Cuxac-D''Aude - Ouveillan','56595F',1574,3
+19,'19','Narbonne - St-Nazaire-D''Aude - Sallèles-D''Aude - Mirepeïsset - Bize-Minervois','F6A777',1576,3
+203001,'BC01','RPI Réveillon / Roches-Grises / Montplaisir','990000',81300,3
+203002,'BC02','RPI Hauts-De-Narbonne','FF3399',81301,3
+203003,'BC03','Mandirac -- Narbonne','06CACA',81302,3
+203005,'BC05','LPA Martin Luther King Ctr Reverdy','886B28',81304,3
+203006,'BC06','Réveillon / Roches-Grises / Montplaisir -- Louise Michel','009999',81305,3
+203007,'BC07','Saint-Germain -- Louise Michel','DB9E25',81306,3
+203101,'BC101','Les-Cabanes / Fleury-D''Aude -- Collège Mailheuls','0033CC',2521279,3
+203121,'BC121','Gruissan Ayguades - Gruissan Pole Échange - Narbonne','147FD0',2521341,3
+203122,'BC122','Gruissan Plage - Gruissan Village - Gruissan Pole Échange - Narbonne','9933CC',2521342,3
+203123,'BC123','Narbonne Plage - Gruissan - Narbonne','0033CC',2521343,3
+203131,'BC131','Sigean - Bages - Narbonne','C40606',2521372,3
+203132,'BC132','Sigean - Bages - Narbonne','D26C06',2521373,3
+203141,'BC141','Portel-Des-Corbières - Peyriac-De-Mer - Narbonne','CC6633',2521403,3
+203142,'BC142','Port-La Nouvelle - Narbonne','00CCFF',2521404,3
+203143,'BC143','Port-La Nouvelle - Narbonne','3E8E8A',2521405,3
+203151,'BC151','Bizanet - Montredon-Des-Corbières - Narbonne','999999',2521434,3
+203152,'BC152','Bizanet - Narbonne Collège Brassens','006600',2521435,3
+203153,'BC153','Raissac Aude - Villedaigne - Montredon-Des-Corbières - Narbonne','5A7C7E',2521436,3
+203154,'BC154','Névian - Montredon-Des-Corbières - Narbonne Pierre Curie','2EB62E',2521437,3
+203155,'BC155','Montredon-Des-Corbières - Narbonne Collège Brassens','CC66CC',2521438,3
+203161,'BC161','Moussan - Marcorignan - Narbonne','669966',2521465,3
+203171,'BC171','Cuxac D''Aude - Narbonne','AF99C5',2521496,3
+203172,'BC172','Ecarts Cuxac Aude - Cuxac Aude - Narbonne','2DA4DD',2521497,3
+203173,'BC173','Ouveillan - Cuxac Aude - Narbonne','339933',2521498,3
+203181,'BC181','Mailhac - Pouzols-Minervois - Ste-Valière - Ventenac-En-Minervois - St-Nazaire-D''Aude - St-Marcel-Sur-Aude - Narbonne','CC6666',2521527,3
+203182,'BC182','Bize-Minervois - Ginestas - Somail - St-Marcel-Sur-Aude - Narbonne','99C044',2521528,3
+203183,'BC183','Argeliers - Mirepeisset - Sallèles-D''Aude - Narbonne','CC33CC',2521529,3
+203200,'BC200','La-Palme -- Collège La Nadière','333366',2522239,3
+203201,'BC201','Ecarts-De-Sigean','336666',2522240,3
+203202,'BC202','Ecarts-De-Leucate','B2A706',2522241,3
+203204,'BC204','Treilles / Caves -- Collège St Louis Gonzague','990000',2522243,3
+203205,'BC205','RPI Caves Ecole - Treilles Ecole','FF3399',2522244,3
+203206,'BC206','RPI - Bages / Prat-De-Cest','06CACA',2522245,3
+203208,'BC208','Treilles - Caves - Palme - Sigean','DB9E25',2522247,3
+203209,'BC209','Roquefort-Des-Corbières - Sigean','22AE8D',2522248,3
+203210,'BC210','Portel-Des-Corbières - Sigean Collège Corbières','147FD0',2522270,3
+203300,'BC300','Mailhac / Pouzols-Minervois / Ste-Valière / Paraza / Ventenac-En-Minervois / St-Nazaire-D''Aude / St-Marcel-Sur-Aude -- Collège Marcelin Albert','9933CC',2523200,3
+203301,'BC301','Argeliers / Mirepeïsset / Bize-Minervois / Le-Somail -- Collège Marcelin Albert','0033CC',2523201,3
+203302,'BC302','Bize-Minervois / Ginestas / Le-Somail -- Collège Marcelin Albert','C40606',2523202,3
+203303,'BC303','Sallèles Aude / St-Marcel-Sur-Aude -- Collège Marcelin Albert','D26C06',2523203,3
+203304,'BC304','Marcorignan / St-Marcel-Sur-Aude -- Collège Marcelin Albert','CC6633',2523204,3
+203305,'BC305','RPI - Mailhac / Pouzols-Minervois','00CCFF',2523205,3
+203306,'BC306','RPI - Ste-Valière / Ventenac-En-Minervois','3E8E8A',2523206,3
+203307,'BC307','RPI - Somail / St-Nazaire-D''Aude','999999',2523207,3
+203309,'BC309','RPI - Ecarts-De-Cuxac-D''Aude','006600',2523209,3
+203310,'BC310','RPI - Canet-D''Aude / Raissac-D''Aude / Villedaigne','5A7C7E',2523231,3
+203400,'BC400','St-Pierre-La-Mer - Fleury-D''Aude - Coursan Collège Mailheuls','2EB62E',2524161,3
+203401,'BC401','Fleury-D''Aude - Cabanes - Coursan Collège Mailheuls','CC66CC',2524162,3
+203402,'BC402','Fleury Aude - Coursan Collège Mailheuls','669966',2524163,3
+203403,'BC403','Salles-D''Aude - Coursan Collège Mailheuls','AF99C5',2524164,3
+203404,'BC404','Armissan - Vinassan - Coursan Collège Mailheuls','2DA4DD',2524165,3
+203405,'BC405','Vinassan - Coursan Collège Mailheuls','339933',2524166,3
+203406,'BC406','RPI - Ecarts Gruissan - Ecoles Gruissan','CC6666',2524167,3
+203407,'BC407','Fleury Aude Cabanes - Fleury Aude Ecole','99C044',2524168,3
+203408,'BC408','RPI - St-Pierre-La-Mer - Fleury Aude Ecole','CC33CC',2524169,3
+213207,'BC207A','RPI - Port-La Nouvelle Circuit Village','CC6666',2522473,3
+223207,'BC207B','Port-La Nouvelle Circuit Plage','009999',2522474,3
+30920001,'CIT1','Citadine 1 - Ctr-Ville Narbonne','B60054',2068803,3
+30920002,'CIT2','Citadine 2 - Parking Relais Maraussan - Parking Relais Carnot','007738',2068804,3

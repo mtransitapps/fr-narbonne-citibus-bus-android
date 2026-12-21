@@ -1,9 +1,42 @@
 {
     "default_route_id_enabled": true,
     "use_route_short_name_for_route_id": true,
+    "route_id_previous_char_configs": [
+        {
+            "char": "BC",
+            "id_part": 203000
+        },
+        {
+            "char": "CIT",
+            "id_part": 30920000
+        }
+    ],
     "default_route_long_name_enabled": true,
+    "route_long_name_cleaners": [
+        {
+            "regex": "^BC\\d+ - ",
+            "comment": "Remove starts with route short name like 'BC12 - '"
+        }
+    ],
     "direction_finder_enabled": true,
     "trip_headsign_remove_via": true,
-    "trip_headsign_cleaners": [],
+    "trip_headsign_cleaners": [
+        {
+            "comment": "Move upper-case, '-' and ' ' from the beginning of the trip headsign to the end",
+            "regex": "^([A-Z-\\s]+) (.+)$",
+            "ignore_case": false,
+            "replacement": "$2 ($1)"
+        },
+        {
+            "regex": "^AM$",
+            "replacement": "Matin"
+        },
+        {
+            "regex": "^PM$",
+            "replacement": "Après-Midi"
+        }
+
+    ],
+    "stop_id_cleanup_regex": "^_",
     "stop_name_cleaners": []
 }

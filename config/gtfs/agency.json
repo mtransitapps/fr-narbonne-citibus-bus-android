@@ -4,5 +4,12 @@
     "default_color_comment": "PINK (from website CSS)",
     "default_color_enabled": true,
     "default_strings_cleaner_enabled": true,
-    "ignore_upper_case_words": []
+    "to_lower_upper_case_words": false,
+    "to_lower_upper_case_words_comment": "Keep upper case city in stop names",
+    "ignore_upper_case_words": [
+        "RPI",
+        "SNCF",
+        "ZI"
+    ],
+     "service_id_cleanup_regex": "_OFFRE"
 }
