@@ -1,0 +1,137 @@
+100,0,'Bonne Source',1
+101,0,'Ctr Commercial Coupe',1
+200,0,'Bonne Source',2
+201,0,'Ctr Commercial Coupe',2
+300,0,'Réveillon 2',3
+301,0,'Sainte Louise',3
+401,0,'Crabit',4
+400,0,'Montesquieu',4
+1000,0,'Gare Routière/Narbonne',10
+1001,0,'Stade (FLEURY)',10
+1100,0,'Narbonne',11
+1101,0,'Vinassan',11
+1200,0,'Narbonne',12
+1201,0,'Saint-Pierre-La-Mer',12
+1300,0,'Gare Routière',13
+1301,0,'Grande Bleue (LEUCATE)',13
+1400,0,'Narbonne',14
+1401,0,'Port-La Nouvelle',14
+1501,0,'Montredon-Des-Corbières',15
+1500,0,'Narbonne',15
+1601,0,'Ginestas',16
+1600,0,'Narbonne',16
+1701,0,'Argeliers',17
+1700,0,'Narbonne',17
+1901,0,'Bize-Minervois',19
+1900,0,'Narbonne',19
+20300100,0,'Ecole Arago',203001
+20300101,0,'Réveillon',203001
+20300200,0,'Ecole Arago',203002
+20300201,0,'Hauts Narbonne',203002
+20300301,0,'La Nautique',203003
+20300300,0,'Montesquieu',203003
+20300501,0,'Narbonne',203005
+20300500,0,'Reverdy',203005
+20300600,0,'Louise Michel',203006
+20300700,0,'Louise Michel',203007
+20310101,0,'Fleury D''Aude',203101
+20310100,0,'Narbonne',203101
+20312101,0,'Gruissan',203121
+20312100,0,'Narbonne',203121
+20312201,0,'Gruissan',203122
+20312200,0,'Narbonne',203122
+20312300,0,'Narbonne',203123
+20312301,0,'St-Pierre Mer',203123
+20313100,0,'Narbonne',203131
+20313101,0,'Sigean',203131
+20313200,0,'Narbonne',203132
+20313201,0,'Sigean',203132
+20314100,0,'Narbonne Louise Michel',203141
+20314101,0,'Portel Corbières',203141
+20314200,0,'Narbonne',203142
+20314201,0,'Port-La Nouvelle',203142
+20314300,0,'Narbonne',203143
+20314301,0,'Port-La Nouvelle',203143
+20315101,0,'Bizanet',203151
+20315100,0,'Narbonne',203151
+20315201,0,'Bizanet',203152
+20315200,0,'Narbonne',203152
+20315300,0,'Narbonne',203153
+20315301,0,'Raïssac',203153
+20315401,0,'Montredon-Des-Corbières',203154
+20315400,0,'Narbonne',203154
+20315500,0,'Narbonne',203155
+20315501,0,'Névian',203155
+20316100,0,'Narbonne',203161
+20316101,0,'St-Marcel Sur Aude',203161
+20317100,0,'Narbonne',203171
+20317101,0,'Ouveillan',203171
+20317201,0,'Cuxac D''Aude',203172
+20317200,0,'Narbonne',203172
+20317301,0,'Cuxac D''Aude',203173
+20317300,0,'Narbonne',203173
+20318101,0,'Mailhac',203181
+20318100,0,'Narbonne',203181
+20318201,0,'Bize-Minervois',203182
+20318200,0,'Narbonne',203182
+20318301,0,'Argeliers',203183
+20318300,0,'Narbonne',203183
+20320001,0,'La Palme',203200
+20320000,0,'Port-La Nouvelle',203200
+20320101,0,'Après-Midi',203201
+20320100,0,'Matin',203201
+20320201,0,'Après-Midi',203202
+20320200,0,'Matin',203202
+20320400,0,'Leucate',203204
+20320401,0,'Sigean',203204
+20320500,0,'Caves',203205
+20320501,0,'Treilles',203205
+20320600,0,'Bages',203206
+20320601,0,'Prat De Cest',203206
+20320800,0,'Sigean',203208
+20320801,0,'Treilles',203208
+20320901,0,'Roquefort-Des-Corbières',203209
+20320900,0,'Sigean',203209
+20321001,0,'Portel-Des-Corbières',203210
+20321000,0,'Sigean',203210
+20330001,0,'Mailhac/Paraza',203300
+20330000,0,'Saint-Nazaire-D''Aude',203300
+20330101,0,'Argeliers',203301
+20330100,0,'Saint-Nazaire-D''Aude',203301
+20330201,0,'Bize-Minervois',203302
+20330200,0,'Saint-Nazaire-D''Aude',203302
+20330300,0,'Saint-Nazaire-D''Aude',203303
+20330301,0,'Sallèles Aude',203303
+20330401,0,'Marcorignan',203304
+20330400,0,'Saint-Nazaire-D''Aude',203304
+20330500,0,'Mailhac',203305
+20330600,0,'Ventenac',203306
+20330701,0,'Après-Midi',203307
+20330700,0,'Matin',203307
+20330900,0,'Cuxac D''Aude',203309
+20331000,0,'Villedaigne',203310
+20340000,0,'Coursan',203400
+20340001,0,'Saint-Pierre-La-Mer',203400
+20340100,0,'Coursan',203401
+20340101,0,'Fleury',203401
+20340200,0,'Coursan',203402
+20340201,0,'Fleury',203402
+20340300,0,'Coursan',203403
+20340301,0,'Salles D''Aude',203403
+20340401,0,'Armissan',203404
+20340400,0,'Coursan',203404
+20340500,0,'Coursan',203405
+20340501,0,'Vinassan',203405
+20340601,0,'Après-Midi',203406
+20340600,0,'Matin',203406
+20340701,0,'Après-Midi',203407
+20340700,0,'Matin',203407
+20340800,0,'Fleury',203408
+20340801,0,'Saint-Pierre-La-Mer',203408
+21320701,0,'Cité Mouettes (PORT-LA NOUVELLE)',213207
+21320700,0,'Ecole Aphonse Daudet (PORT-LA NOUVELLE)',213207
+22320700,0,'Port-La Nouvelle',223207
+22320701,0,'Port-La-Nouvelle',223207
+3092000100,0,'Parking Relais Creissel',30920001
+3092000200,0,'Parking Relais Carnot',30920002
+3092000201,0,'Parking Relais Maraussan',30920002
