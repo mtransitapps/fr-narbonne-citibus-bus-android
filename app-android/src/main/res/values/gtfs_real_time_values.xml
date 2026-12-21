@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation,UnusedResources">
-    <!-- More settings available: https://github.com/mtransitapps/commons-android/blob/master/src/main/res/values/gtfs_real_time_values.xml -->
-    <string name="gtfs_real_time_agency_service_alerts_url">INSERT_URL_OR_REMOVE</string>
-    <string name="gtfs_real_time_agency_vehicle_positions_url">INSERT_URL_OR_REMOVE</string>
-    <string name="gtfs_real_time_agency_trip_updates_url">INSERT_URL_OR_REMOVE</string>
+    <string name="gtfs_real_time_agency_url">https://feed-citibus-narbonne.ratpdev.com/GTFS-RT/gtfs-rt.bin</string>
+    <string name="gtfs_real_time_agency_service_alerts_url">@string/gtfs_real_time_agency_url</string>
+    <string name="gtfs_real_time_agency_vehicle_positions_url">@string/gtfs_real_time_agency_url</string>
+    <string name="gtfs_real_time_agency_trip_updates_url">@string/gtfs_real_time_agency_url</string>
 </resources>
