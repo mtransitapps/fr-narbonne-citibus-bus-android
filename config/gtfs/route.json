@@ -11,6 +11,20 @@
             "id_part": 30920000
         }
     ],
+    "route_short_name_to_route_id_configs": [
+        {
+            "route_short_name": "TAD_Corbieres",
+            "route_id": 201431518
+        },
+        {
+            "route_short_name": "TAD_Littoral",
+            "route_id": 201412920
+        },
+        {
+            "route_short_name": "TAD_Minervois",
+            "route_id": 201413914
+        }
+    ],
     "default_route_long_name_enabled": true,
     "route_long_name_cleaners": [
         {
