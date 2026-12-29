@@ -23,6 +23,10 @@
         {
             "route_short_name": "TAD_Minervois",
             "route_id": 201413914
+        },
+        {
+            "route_short_name": "TPMR",
+            "route_id": 20161318
         }
     ],
     "default_route_long_name_enabled": true,
